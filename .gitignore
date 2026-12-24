@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+outputs/
+logs/
+model_cache/
+
+# Datasets: only the ALFWorld task lists and the hold-out splits are tracked
+data/*
+!data/holdout/
+!data/alfworld/
+data/alfworld/*
+!data/alfworld/alfworld.yaml
+!data/alfworld/alfworld_tasks_suffix*.json

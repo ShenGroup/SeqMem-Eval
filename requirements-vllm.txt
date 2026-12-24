@@ -1,0 +1,2 @@
+# Serves local models for the vllm/ backend; use a separate environment.
+vllm==0.15.1

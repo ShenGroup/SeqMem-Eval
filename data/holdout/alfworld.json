@@ -1,0 +1,98 @@
+[
+  {
+    "goal": "Place the two glass vases in the fridge.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-Glassbottle-None-Fridge-1/trial_T20190906_210352_897478/game.tw-pddl"
+  },
+  {
+    "goal": "Move two credit cards to the couch. ___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-CreditCard-None-Sofa-207/trial_T20190909_085924_009925/game.tw-pddl"
+  },
+  {
+    "goal": "To move two media devices to the night stand on the right side of the bed.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-CellPhone-None-SideTable-310/trial_T20190908_123211_754215/game.tw-pddl"
+  },
+  {
+    "goal": "put two candles in bathroom drawer___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-Candle-None-Drawer-409/trial_T20190909_060303_838571/game.tw-pddl"
+  },
+  {
+    "goal": "Move a pepper shaker from a cabinet to a drawer.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_and_place_simple-PepperShaker-None-Drawer-13/trial_T20190908_230731_141286/game.tw-pddl"
+  },
+  {
+    "goal": "Move the keys from the top of the black table to the drawer inside.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_and_place_simple-KeyChain-None-Drawer-208/trial_T20190909_013444_420195/game.tw-pddl"
+  },
+  {
+    "goal": "Pick up the card from the cabinet top and put it on the table___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_and_place_simple-CreditCard-None-DiningTable-329/trial_T20190909_003233_231673/game.tw-pddl"
+  },
+  {
+    "goal": "Put soap in a drawer.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_and_place_simple-SoapBar-None-Drawer-409/trial_T20190909_100430_737876/game.tw-pddl"
+  },
+  {
+    "goal": "Put the cooked tomato on the round table___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201040_216331/game.tw-pddl"
+  },
+  {
+    "goal": "Put a warm mug at the coffee maker.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-11/trial_T20190907_164357_593878/game.tw-pddl"
+  },
+  {
+    "goal": "Put a heated mug on the coffee machine. ___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-7/trial_T20190908_105411_917940/game.tw-pddl"
+  },
+  {
+    "goal": "To heat a potato and place it in the trash can.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-3/trial_T20190908_121700_859707/game.tw-pddl"
+  },
+  {
+    "goal": "cool the bread in the refrigerator, put it on the table___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Bread-None-DiningTable-26/trial_T20190906_183934_151879/game.tw-pddl"
+  },
+  {
+    "goal": "Put the chilled potato in the microwave___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Potato-None-Microwave-13/trial_T20190907_200955_697787/game.tw-pddl"
+  },
+  {
+    "goal": "Put the chilled mug in the cabinet___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Mug-None-Cabinet-22/trial_T20190908_144232_130522/game.tw-pddl"
+  },
+  {
+    "goal": "Put the cold bottle in the cabinet___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-WineBottle-None-Cabinet-16/trial_T20190907_084028_991219/game.tw-pddl"
+  },
+  {
+    "goal": "Place a washed spoon in a drawer with the fork.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Spoon-None-Drawer-5/trial_T20190907_080537_064131/game.tw-pddl"
+  },
+  {
+    "goal": "Put a wet sponge on the metal rack. ___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-DishSponge-None-Cart-430/trial_T20190906_233436_645915/game.tw-pddl"
+  },
+  {
+    "goal": "To rinse a kettle and put it in the cabinet. ___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Kettle-None-Cabinet-3/trial_T20190909_151519_764841/game.tw-pddl"
+  },
+  {
+    "goal": "Rinse off the pan.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Pan-None-StoveBurner-26/trial_T20190907_012527_434405/game.tw-pddl"
+  },
+  {
+    "goal": "View a watch by lamp light. ___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/look_at_obj_in_light-Watch-None-DeskLamp-205/trial_T20190907_001900_859623/game.tw-pddl"
+  },
+  {
+    "goal": "Inspect a book from the bed with a light.___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/look_at_obj_in_light-Book-None-DeskLamp-317/trial_T20190907_162837_975033/game.tw-pddl"
+  },
+  {
+    "goal": "Carry a CD while turning on the lamp___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/look_at_obj_in_light-CD-None-DeskLamp-305/trial_T20190909_132423_909909/game.tw-pddl"
+  },
+  {
+    "goal": "Examine the pillow by the light on the desk. ___0",
+    "gamefile": "data/alfworld/json_2.1.1/train/look_at_obj_in_light-Pillow-None-DeskLamp-320/trial_T20190906_225849_878033/game.tw-pddl"
+  }
+]
