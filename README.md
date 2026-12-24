@@ -141,11 +141,14 @@ To add a method, implement `retrieve_memory`, `generate` and `update_memory` fro
 ## Citation
 
 ```bibtex
-@inproceedings{dong2027seqmemeval,
-  title     = {Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving {LLM} Memory},
-  author    = {Dong, Songwei and Chen, Zihan and Shi, Chengshuai and Wang, Peng and Li, Jundong and Shen, Cong},
-  booktitle = {International Conference on Learning Representations},
-  year      = {2027}
+@misc{dong2026scoreenoughrethinkingevaluation,
+  title={Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory},
+  author={Songwei Dong and Zihan Chen and Chengshuai Shi and Peng Wang and Jundong Li and Cong Shen},
+  year={2026},
+  eprint={2605.15384},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2605.15384},
 }
 ```
 
